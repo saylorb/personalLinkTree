@@ -119,6 +119,12 @@ body::before {
     border-color: transparent;
 }
 
+.link-button.aex:hover {
+    background: linear-gradient(135deg, #0d9488 0%, #047857 100%);
+    color: white;
+    border-color: transparent;
+}
+
 .link-icon {
     display: flex;
     align-items: center;
@@ -128,7 +134,8 @@ body::before {
     margin-right: 12px;
 }
 
-.clique-logo {
+.clique-logo,
+.aex-logo {
     width: 24px;
     height: 24px;
     object-fit: contain;
